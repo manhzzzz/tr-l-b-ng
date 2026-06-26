@@ -1,0 +1,28 @@
+# Audio Processing
+pygame-ce>=2.5.0
+
+# MQTT Client
+paho-mqtt>=2.0.0
+
+# NLP & AI
+ollama>=0.4.0
+
+# Speech Recognition (STT - Auto: Google → Whisper)
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14
+sounddevice
+numpy
+
+# STT Offline (Tùy chọn tải nặng 150MB)
+faster-whisper>=1.1.0
+
+# Text-to-Speech (TTS)
+piper-tts>=1.2.0
+edge-tts>=6.1.3
+
+# Web Search & Utils
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# YouTube Downloader (Music Playing)
+yt-dlp

@@ -1,0 +1,29 @@
+# Antigravity / Agent system directories
+brain/
+.gemini/
+.agents/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# Local media / audio files
+*.wav
+*.mp3
+
+# Local application data
+python_server/user_memory.json
+python_server/debug_last_record.wav
+
+# IDE / OS settings
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
